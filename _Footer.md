@@ -2,7 +2,7 @@
 
 Creating a project plan for the remaining 60% of the project, based on the provided code, requires breaking down the tasks, estimating timeframes, and allocating resources effectively. Let's structure it into three weeks:
 
-Week 1:
+# Week 1:
 Objective: Complete Data Analysis and Visualization Components
 
 ## Data Storytelling:
