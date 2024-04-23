@@ -28,3 +28,16 @@ Objective: Enhance User Interaction and Graphical Elements
 * Refine UI layout and aesthetics for better user experience.
 * Implement navigation controls between different graph pages.
 * Fine-tune widget placements and styling.
+
+# Week 3:
+Objective: Testing, Documentation, and Finalization
+
+## Testing:
+* Conduct comprehensive testing of the entire application.
+* Identify and resolve any bugs or issues.
+* Test on different platforms and screen resolutions for compatibility.
+## Documentation:
+* Write ReadMe File
+Create developer documentation for future maintenance and updates.
+## Finalization:
+* review of the entire project.
