@@ -5,16 +5,16 @@ Creating a project plan for the remaining 60% of the project, based on the provi
 Week 1:
 Objective: Complete Data Analysis and Visualization Components
 
-Data Storytelling:
+## Data Storytelling:
 * Analyze the Spotify dataset to extract meaningful insights.
 * Determine key storytelling points.
 * Design visualizations to support the narrative.
 * Implement data storytelling page in the UI.
-Descriptive Graphs:
+## Descriptive Graphs:
 * Implement additional descriptive graphs based on dataset attributes.
 * Ensure integration with the UI for user interaction.
 * Test graph generation functionality.
-Distribution Graphs:
+## Distribution Graphs:
 * Explore other distribution aspects of the dataset.
 * Design and implement corresponding visualization graphs.
 * Integrate distribution graphs into the UI.
